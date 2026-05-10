@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="https://aframe.io"></script>
+  </head>
+  <body>
+    <a-scene>
+      <!-- Fondo Selva Oscura -->
+      <a-sky color="#051205"></a-sky>
+      <a-plane position="0 0 0" rotation="-90 0 0" width="50" height="50" color="#1a1a1a"></a-plane>
+
+      <!-- Título -->
+      <a-text value="GALERIA CUBO BLANCO\nAmazonas - Valle" position="0 4 -3" align="center" color="#77f777"></a-text>
+
+      <!-- OBRA 1: Paolo Roca (Imagen de prueba) -->
+      <a-image src="https://picsum.photos" position="-3 2 -5" width="2.5" height="3.5"></a-image>
+      <a-text value="Santa Maria\nPaolo Roca" position="-3 0 -5" align="center" width="3"></a-text>
+
+      <!-- OBRA 2: Julio Cesar Zuta (Imagen de prueba) -->
+      <a-image src="https://picsum.photos" position="3 2 -5" width="2.5" height="3.5"></a-image>
+      <a-text value="Texturas\nJulio Cesar Zuta" position="3 0 -5" align="center" width="3"></a-text>
+
+      <a-light type="ambient" intensity="0.8"></a-light>
+    </a-scene>
+  </body>
+</html>
